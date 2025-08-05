@@ -1,0 +1,7 @@
+- Colonna successo commerciale (quante volte il libro è best seller)
+- Correlazione spearman tra il successo commerciale e le varie caratteristiche dei libri
+- Si ottiene autore con caratteristiche medie dei libri - raggruppamento per autore e medie (prezzo medio, rating medio, review medie) lo ha fatto sull'anno medio
+- Correlazioni da traccia - che non ci sono
+- 1 - HEATMAP (corr migliore col n. recensioni)
+- 2 - SCATTER che dimostra comunque la debolezza della corr tra times featured e n. recensioni (consideriamo Spearman dallo 0.7 in su)
+- Tabella autore libro e genere

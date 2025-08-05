@@ -1,0 +1,4 @@
+Librerie Installate:
+- Flask (web framework) -> pip install Flask
+- PyMySQL (connettore db MySQL) -> pip install PyMySQL
+- Cerberus (validazione dati in entrata) -> pip install cerberus

@@ -1,0 +1,12 @@
+Librerie installate:
+- Pandas (creazione e gestione di dataframe) -> pip install pandas
+- Matplotlib  (creazione di grafici di base) -> pip install matplotlib
+- Scipy (calcoli scientifici e statistici) -> pip install scipy
+# con un unico comando di installazione posso installare tutte e tre: pip install pandas matplotlib scipy
+- Scikit Learn (preprocessing e modelli ML) -> pip install scikit-learn
+- Seaborn (funzionalità grafiche e dataset) -> pip install seaborn
+- Kneed (individuazione numero cluster) -> pip install kneed
+- Pycountry (informazioni globali sui paesi) -> pip install pycountry
+- PymySQL (connettore per database MySQL) -> pip install pymysql
+- Flask (web framework) -> pip install Flask
+- pip install beautifulsoup

@@ -1,0 +1,23 @@
+class Categoria:
+
+    def __init__(self, id=None, descrizione=None, autovetture=None):
+        self.id = id
+        self.descrizione = descrizione
+        self.autovetture = autovetture if autovetture else [] # autovetture è una lista in cui ci sono tutti gli oggetti autovettura; metto l'if nella casistica in cui la lista sia ancora vuota (non popolata)
+
+# metodo di deserializzazione (da json -> ad oggetto Cliente)
+    @classmethod
+    def deserializzazione(cls, json):
+        return cls(**json)
+
+    # metodo di serializzazione (Cliente -> json)
+    def serializzazione(self):
+        return self.__dict__ # ritorna dizionario intrinseco dell'oggetto cliente (dizionario compatibile col json)
+
+# metodo di serializzazione per inclusione Categoria nel json Autovettura
+    def serializzazione_per_autovettura(self):
+        return {
+            "id": self.id,
+            "descrizione": self.descrizione
+        }
+    # lasciamo perdere autovetture perchè in questo caso è solo una lista vuota; valorizzo solo id e nome
